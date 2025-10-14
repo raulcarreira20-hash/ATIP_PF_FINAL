@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PostFinance – ATIP Pro (EN)</title>
+    <link rel="icon" href="/logo.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { pf: { yellow: '#FFD400', teal:'#0F4A4A', ink:'#0A0A0A' } },
+            boxShadow: { card: '0 14px 48px rgba(0,0,0,.08)' },
+            borderRadius: { xl2: '1.25rem' }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-white text-pf-ink">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
